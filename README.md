@@ -1,85 +1,73 @@
-![Ignacio Badenes — Técnico de Sistemas, Informática Aplicada y Soporte](assets/banner.svg)
+![Ignacio Badenes — Técnico de Sistemas y Redes](assets/banner.svg)
 
 <div align="center">
 
 # Ignacio Badenes
 
-**Técnico de Sistemas · Informática Aplicada y Soporte**  
-Especialista en automatización, datos y desarrollo local-first · Castellón de la Plana, España
+**Técnico de Sistemas y Redes · Soporte IT · Automatización aplicada**<br>
+España · Teletrabajo desde cualquier punto del país
 
-[![Estado](https://img.shields.io/badge/Disponible-%E2%9C%85-22c55e?style=for-the-badge)](mailto:nbrbadenes99@gmail.com)
-[![GitHub](https://img.shields.io/badge/github.com/yosoyignicion-181717?style=for-the-badge&logo=github&logoColor=ff3b4e)](https://github.com/yosoyignicion)
-[![Email](https://img.shields.io/badge/nbrbadenes99@gmail.com-ff3b4e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nbrbadenes99@gmail.com)
+[Abierto a oportunidades de entrada](mailto:nbrbadenes99@gmail.com) · [Email](mailto:nbrbadenes99@gmail.com) · [Enlaces y formulario](https://yosoyignicion.netlify.app/links)
 
 </div>
 
 ---
 
-## Sobre mí
+## Perfil
 
-Técnico informático con formación reglada en sistemas y entornos digitales. Perfil **responsable, organizado y metódico**, centrado en la gestión de datos, resolución de incidencias y aplicación rigurosa de protocolos operativos. Trabajo con autonomía, puntualidad y rápida adaptación a flujos de equipo.
+Estoy empezando mi recorrido profesional en informática y busco una oportunidad donde aportar mi formación en sistemas, redes y soporte, aprender con un equipo y ganar experiencia práctica. Estoy abierto a distintos puestos de entrada relacionados con mis conocimientos: soporte técnico o CAU, microinformática, operaciones IT, apoyo en sistemas y redes, soporte de aplicaciones y automatización.
 
-Fuera del día a día, construyo y publico **herramientas propias** de automatización y tratamiento de datos: proyectos reales, con tests, documentación y licencia, para que quien los use confíe en lo que hace el programa.
+Mi formación reglada es en Mantenimiento de Sistemas Informáticos y Redes de Comunicación. En paralelo, desarrollo proyectos personales con Python y C++ sobre documentos, audio, datos, redes y herramientas locales de IA. Son trabajos de portfolio: muestran cómo resuelvo problemas y cómo documento y pruebo código; no los presento como despliegues en empresas ni como resultados comerciales.
 
-| Competencia | Detalle |
-|-------------|---------|
-| **🖥️ Sistemas y soporte** | Mantenimiento HW/SW · Instalación y configuración Windows/Linux · Redes locales · Resolución incidencias Nivel 1 |
-| **🗂️ Datos y ofimática** | Procesamiento masivo de archivos · Actualización de BBDD · Verificación de datos web · Ofimática avanzada + IA aplicada |
-| **🛡️ Operativa y protocolos** | Supervisión de accesos · Gestión de incidencias · Atención y registro de usuarios · Cumplimiento normativas seguridad |
-| **🌐 Idiomas** | Español (nativo) · Inglés técnico (lectura fluida de documentación) |
+## Ámbitos en los que puedo aportar
 
----
+- **Soporte y microinformática:** montaje, configuración y diagnóstico de hardware, software y puestos de trabajo; fundamentos de redes y atención ordenada de incidencias.
+- **Sistemas y redes:** formación en GNU/Linux, servidores y redes locales, más práctica personal con herramientas de inventario y análisis de red.
+- **Aplicaciones y automatización:** proyectos personales en Python, APIs, SQL, procesamiento de documentos y automatización de tareas.
+
+Me interesa empezar por el área que mejor encaje con el puesto y el equipo. La programación y la IA aplicada son líneas de crecimiento, no una afirmación de experiencia profesional como desarrollador o especialista en IA.
 
 ## Proyectos destacados
 
-Seis desarrollos autónomos, publicados y mantenidos. Cada uno resuelve un problema concreto desde una óptica distinta: **RAG local, auditoría, datos, automatización, transcripción y rendimiento**.
+| Proyecto | Qué hace | Estado y evidencia |
+|---|---|---|
+| [Aethernet](https://github.com/yosoyignicion/Aethernet) | Herramienta local para revisar redes Wi-Fi y dispositivos de una LAN. | Proyecto personal. [Cambios de backup, restauración y bloqueo](https://github.com/yosoyignicion/Aethernet/tree/codex/portfolio-upgrade) están en una rama de trabajo, aún sin integrar en `main`. |
+| [LocalGrant-Finder](https://github.com/yosoyignicion/LocalGrant-Finder) | Prototipo para reunir convocatorias públicas y buscar oportunidades con filtros y búsqueda semántica. | [CI verde en el PR #1](https://github.com/yosoyignicion/LocalGrant-Finder/pull/1), incluida la ruta de migraciones con PostgreSQL y pgvector. El PR sigue abierto; los cambios aún no están integrados en `main`. |
+| [LexiForge](https://github.com/yosoyignicion/LexiForge) | Aplicación local para indexar y consultar documentos PDF. | Proyecto personal; el workflow de pruebas está en [una rama de trabajo](https://github.com/yosoyignicion/LexiForge/tree/codex/portfolio-upgrade), pendiente de integrar. |
 
-| Proyecto | Stack | Descripción | Métricas |
-|----------|-------|-------------|----------|
-| **[LexiForge](https://github.com/yosoyignicion/LexiForge)** | `Python` `PyMuPDF` `SQLite FTS5` `Ollama` `Streamlit` | Motor local anti-paywall para opositores e investigadores: indexa PDFs masivos (+800 págs), búsqueda híbrida BM25⊕vectores, RAG con streaming, fichas EPUB/Markdown y examen interactivo. **0 SDKs externos**. | `31 tests` ✅ · `~2k líneas` · Huella SHA-256 + dedup · RRF híbrido |
-| **[Aethernet](https://github.com/yosoyignicion/Aethernet)** | `Python` `NiceGUI` `FastAPI` `SQLite` `nmcli` `scapy` | Audita tu WiFi doméstico sin salir de tu equipo: escaneo pasivo, motor de reglas (evil twin, deauth, canal saturado), inventario LAN y monitor no disruptivo. Todo 100% local, sin nube ni telemetría. | `146 tests` ✅ · `CI verde (3.11/3.12)` · `mypy --strict 0 errores` |
-| **[LocalGrant-Finder](https://github.com/yosoyignicion/LocalGrant-Finder)** | `Python` `FastAPI` `pgvector` `SQLite/PostgreSQL` `Docker` | Convierte el BOE en decisiones de financiación: ingiere y normaliza subvenciones públicas, búsqueda híbrida (BM25 + semántica) y seguimiento por fases. Funciona offline, sin API keys. | `69 tests` ✅ · `CI verde` · `Migraciones Alembic` |
-| **[SystemBridge-AI](https://github.com/yosoyignicion/SystemBridge-AI)** | `Python` `FastAPI` `OCR` `LLM local` `Docker` | Transforma facturas, tickets y escaneos en libro contable equilibrado y auditable: lectura determinista + OCR, valida totales y envía lo dudoso a revisión humana. | `71 tests` ✅ · `Métricas Prometheus` · `Decimal, nunca float` · `Idempotente` |
-| **[scribeforge](https://github.com/yosoyignicion/scribeforge)** | `Python` `faster-whisper` `CTranslate2` `Ollama` `Groq` | Transcripción local de audio/vídeo con precisión quirúrgica: actas, resúmenes e informes LLM en 4 pasos. Sin APIs de pago, sin muros de duración (>2 h en bloques con solape), cero telemetría. Reanudable por caché hash y post-procesado anti-alucinación con SRT. | `30+ tests + QA E2E` ✅ · `MIT` · `Transcripción 100% local` · `Ollama/Groq híbrido` |
-| **[AssetShrink](https://github.com/yosoyignicion/AssetShrink)** | `C++17` `WebP` `CMake` `Multiplataforma` | Comprime y convierte imágenes en lote al 100% en local, sin subir nada a servidores. Motor multihilo, comparador visual y binarios listos para Linux, macOS y Windows. | `Release v1.0.0` · `CI en 3 sistemas` · `1 ⭐` |
+### Otros proyectos
 
----
+- [ScribeForge](https://github.com/yosoyignicion/scribeforge): transcripción de audio y vídeo en local; el resumen puede configurarse con un proveedor local o remoto. La configuración local por defecto está en [una rama de trabajo](https://github.com/yosoyignicion/scribeforge/tree/codex/portfolio-upgrade), todavía no integrada.
+- [SystemBridge-AI](https://github.com/yosoyignicion/SystemBridge-AI): prototipo para extraer información de facturas y recibos y dejar los casos dudosos para revisión humana.
+- [AssetShrink](https://github.com/yosoyignicion/AssetShrink): herramienta C++ para procesar imágenes por lotes.
+- [SeatQuality](https://github.com/yosoyignicion/SeatQuality): demo web con datos ficticios y almacenamiento en el navegador; no tiene servidor ni base de datos central.
 
-## Descargas
+Estos repositorios son proyectos propios. Una prueba automatizada correcta valida el comportamiento cubierto por esa prueba; no equivale por sí sola a una certificación, una implantación en producción ni una validación comercial.
 
-| Archivo | Descripción |
-|---------|-------------|
-| [📄 CV Técnico - Ignacio Badenes (PDF)](./CV%20T%C3%A9cnico%20-%20Ignacio%20Badenes.pdf) | Currículum actualizado: formación, experiencia, competencias técnicas y proyectos |
+## Formación y trayectoria
 
----
+- **Formación Profesional en Mantenimiento de Sistemas Informáticos y Redes de Comunicación**, IES Vicent Castell i Domènech · 2016–2018.
+- **Vigilante de Seguridad**, Omniaseguridad · Castellón · 2021–2022. Experiencia en aplicación de protocolos, control de accesos y gestión de incidencias en entornos con responsabilidad.
+- **Formación complementaria** en programación, IA aplicada y competencias digitales · 2024–2026. El [CV técnico en PDF](./CV%20T%C3%A9cnico%20-%20Ignacio%20Badenes.pdf) incluye el detalle.
 
-## Herramientas
+## Herramientas usadas en proyectos personales
 
-`Windows` · `Linux` · `Redes locales` · `Ofimática avanzada` · `Python` · `FastAPI` · `SQL` · `Git` · `Docker` · `Automatización` · `IA aplicada` · `C++` · `TypeScript` · `Astro`
+`Python` · `C++17` · `GNU/Linux` · `SQL` · `FastAPI` · `SQLite` · `PostgreSQL` · `Git/GitHub` · `Docker` · `OCR` · `Ollama` · `procesamiento de PDF, audio e imágenes`
 
----
+**Idiomas:** español y catalán nativos · inglés: buen nivel de lectura y escritura técnica; conversación en desarrollo.
 
-## ¿Trabajamos juntos?
+## Qué busco
 
-Si has llegado hasta aquí, ya sabes cómo trabajo: **con método, con tests y sin promesas que no pueda sostener**. Busco un equipo donde aportar esa base sólida de sistemas y datos, y seguir creciendo rodeado de gente que cuida el detalle.
-
-Si tu proyecto necesita a alguien puntual, ordenado y con muchas ganas de aprender —o solo quieres contrastar una idea— escríbeme. Respondo siempre, y con gusto.
-
-![Disponible ahora](assets/status-available.svg)
-
----
+Busco una oportunidad de entrada en informática, en modalidad remota desde cualquier punto de España. Puedo aportar en soporte, sistemas, operaciones o aplicaciones y también valoro otras áreas informáticas compatibles con mi formación y práctica. Mi inglés me permite leer y redactar documentación técnica; estoy mejorando la conversación.
 
 ## Contacto
 
-| Canal | Enlace |
-|-------|--------|
-| ✉️ **Email** | [nbrbadenes99@gmail.com](mailto:nbrbadenes99@gmail.com) |
-| 🌐 **Enlaces & formulario** | [yosoyignicion.netlify.app/links](https://yosoyignicion.netlify.app/links) |
-
-📍 **Castellón de la Plana, España**
+- [Email](mailto:nbrbadenes99@gmail.com)
+- [Enlaces y formulario](https://yosoyignicion.netlify.app/links)
+- [CV técnico en PDF](./CV%20T%C3%A9cnico%20-%20Ignacio%20Badenes.pdf)
 
 ---
 
 <div align="center">
-<sub>Perfil de <strong>Ignacio Badenes</strong> · <a href="https://github.com/yosoyignicion">github.com/yosoyignicion</a> · Construido con 🔥 y cero telemetría</sub>
+<sub>Ignacio Badenes · Castellón de la Plana · Perfil revisado el 7 de diciembre de 2026</sub>
 </div>
