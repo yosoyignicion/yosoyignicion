@@ -5,7 +5,7 @@
 # Ignacio Badenes
 
 **Técnico de Sistemas y Redes · Soporte IT · Automatización aplicada**<br>
-Castellón de la Plana · Presencial, híbrido o remoto
+España · Remoto desde cualquier punto del país; presencial o híbrido en Castellón/Comunitat Valenciana
 
 [Abierto a oportunidades de entrada](mailto:nbrbadenes99@gmail.com) · [Email](mailto:nbrbadenes99@gmail.com) · [Enlaces y formulario](https://yosoyignicion.netlify.app/links)
 
@@ -54,11 +54,11 @@ Estos repositorios son proyectos propios. Una prueba automatizada correcta valid
 
 `Python` · `C++17` · `GNU/Linux` · `SQL` · `FastAPI` · `SQLite` · `PostgreSQL` · `Git/GitHub` · `Docker` · `OCR` · `Ollama` · `procesamiento de PDF, audio e imágenes`
 
-**Idiomas:** español y catalán nativos · inglés técnico para leer y redactar documentación.
+**Idiomas:** español y catalán nativos · inglés: buen nivel de lectura y escritura técnica; conversación en desarrollo.
 
 ## Qué busco
 
-Una oportunidad de entrada en tecnología, en Castellón o en modalidad híbrida/remota, donde pueda contribuir en soporte, sistemas, operaciones o aplicaciones y seguir ampliando responsabilidades con experiencia. También estoy abierto a otras áreas de informática compatibles con mi formación y práctica actual.
+Busco una oportunidad de entrada en España, con preferencia por remoto desde cualquier punto del país o presencial/híbrido en Castellón y la Comunitat Valenciana. Puedo contribuir en soporte, sistemas, operaciones o aplicaciones y también valoro otras áreas de informática compatibles con mi formación y práctica. Mi inglés me permite leer y redactar documentación técnica; estoy mejorando la conversación.
 
 ## Contacto
 
