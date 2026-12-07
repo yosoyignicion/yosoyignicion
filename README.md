@@ -5,7 +5,7 @@
 # Ignacio Badenes
 
 **Técnico de Sistemas y Redes · Soporte IT · Automatización aplicada**<br>
-España · Remoto desde cualquier punto del país; presencial o híbrido en Castellón/Comunitat Valenciana
+España · Teletrabajo desde cualquier punto del país
 
 [Abierto a oportunidades de entrada](mailto:nbrbadenes99@gmail.com) · [Email](mailto:nbrbadenes99@gmail.com) · [Enlaces y formulario](https://yosoyignicion.netlify.app/links)
 
@@ -58,7 +58,7 @@ Estos repositorios son proyectos propios. Una prueba automatizada correcta valid
 
 ## Qué busco
 
-Busco una oportunidad de entrada en España, con preferencia por remoto desde cualquier punto del país o presencial/híbrido en Castellón y la Comunitat Valenciana. Puedo contribuir en soporte, sistemas, operaciones o aplicaciones y también valoro otras áreas de informática compatibles con mi formación y práctica. Mi inglés me permite leer y redactar documentación técnica; estoy mejorando la conversación.
+Busco una oportunidad de entrada en informática, en modalidad remota desde cualquier punto de España. Puedo aportar en soporte, sistemas, operaciones o aplicaciones y también valoro otras áreas informáticas compatibles con mi formación y práctica. Mi inglés me permite leer y redactar documentación técnica; estoy mejorando la conversación.
 
 ## Contacto
 
